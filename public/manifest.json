@@ -1,0 +1,16 @@
+{
+  "name": "Culinary Compass",
+  "short_name": "Culinary Compass",
+  "description": "Recipe explorer and meal planner",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "/next.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
